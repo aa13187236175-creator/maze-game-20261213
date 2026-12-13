@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lanterndeep — a maze of embers</title>
+<style>
+  html,body{margin:0;background:#0b0e1a;color:#f3e9d2;font-family:Georgia,serif}
+  #wrap{width:1024px;margin:0 auto;padding:14px 0}
+  h1{margin:0 0 2px;font-size:30px;letter-spacing:3px;color:#ffd98a}
+  #sub{margin:0 0 10px;color:#9fb0d8;font-style:italic}
+  canvas{display:block;border:2px solid #3a4470;border-radius:10px;background:#11162b}
+  #help{margin-top:8px;color:#c9d4f2;font-size:15px}
+  b{color:#ffd98a}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>LANTERNDEEP</h1>
+  <p id="sub">Carry the last lantern through the drowned hedge-maze. Gather 3 ember keys, dodge the Shade, reach the golden gate.</p>
+  <canvas id="game" width="1024" height="640"></canvas>
+  <p id="help"><b>WASD / arrows</b> move &nbsp;·&nbsp; <b>click</b> a corridor to walk there &nbsp;·&nbsp; <b>Space</b> flare the lantern (reveals map, costs 5s) &nbsp;·&nbsp; <b>R</b> new maze</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
