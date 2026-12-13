@@ -1,3 +1,9 @@
+// Lanterndeep hand-in: gather 3 ember keys in a fogged hedge-maze, dodge the
+// Shade that hunts one step for every two of yours, and reach the golden gate.
+// The hand-in program below copies game/ and screenshots/ to /output and
+// writes the dossier the judge reads. Screenshots show the start banner, a
+// mid-run lantern-lit corridor with the minimap filling in, and the cleared
+// depth banner with its time and step count.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
